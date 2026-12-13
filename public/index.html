@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Token Pre-Check Agent — Solana token pre-screening</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <h1>🔎 Token Pre-Check Agent</h1>
+  <p class="sub">Certification-style pre-screening for Solana tokens. Paste a mint address;
+  the agent runs an 8-point checklist (liquidity, holder concentration, age, turnover,
+  volatility, pools, mint/freeze authority) and issues a PASS / WARN / FAIL report with evidence.</p>
+
+  <form id="check-form">
+    <input id="mint" placeholder="Solana mint address, e.g. So11111111111111111111111111111111111111112" autocomplete="off">
+    <button type="submit">Run pre-check</button>
+  </form>
+  <p id="live-status" class="note"></p>
+
+  <section>
+    <h2>Sample reports <span class="badge sample">SAMPLE DATA</span></h2>
+    <p class="note">Hand-written illustrative numbers for development/demo — not real tokens,
+    not CoinGecko data, not real results.</p>
+    <div id="samples"></div>
+  </section>
+
+  <section id="report" hidden></section>
+
+  <footer>
+    <p>Live mode: <strong>Data by CoinGecko API</strong> (Solana onchain endpoints).
+    Scores and PASS/WARN/FAIL verdicts are calculated by this product, not CoinGecko fields.
+    Read-only: no wallet connection, no signing, no transfers. Not financial advice.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
