@@ -1,0 +1,1 @@
+{"description":"Token Pre-Check Agent: certification-style PASS/WARN/FAIL pre-screening for Solana tokens using CoinGecko onchain data.","engines":{"node":">=20"},"name":"token-precheck-agent","private":true,"scripts":{"start":"node src/server.mjs","test":"node --test"},"type":"module","version":"0.1.0"}

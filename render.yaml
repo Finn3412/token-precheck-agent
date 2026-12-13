@@ -1,0 +1,12 @@
+# Render Blueprint — free web service. The API key is NOT in this file:
+# Finn sets COINGECKO_API_KEY in the Render dashboard (sync: false prompts for it).
+services:
+  - type: web
+    name: token-precheck-agent
+    runtime: node
+    plan: free
+    buildCommand: "true"
+    startCommand: npm start
+    envVars:
+      - key: COINGECKO_API_KEY
+        sync: false
